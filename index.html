@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7e9e4">
+  <title>A Little Surprise for You ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100svh; padding: 24px 14px;
+      display: grid; place-items: center;
+      background: radial-gradient(circle at top, #fff8f2, #f3d9d5 75%, #e8a0bf);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    main { width: min(100%, 560px); text-align: center; }
+    .intro { color: #765449; margin: 0 0 14px; font-size: clamp(1.15rem, 4vw, 1.55rem); }
+    .photo-link {
+      position: relative; display: block; overflow: hidden;
+      border: 8px solid #fffaf4; border-radius: 8px;
+      box-shadow: 0 16px 45px #76544935;
+      transform: rotate(-1deg); transition: transform .25s ease, box-shadow .25s ease;
+      text-decoration: none;
+    }
+    .photo-link:hover, .photo-link:focus-visible {
+      transform: rotate(0deg) scale(1.012);
+      box-shadow: 0 20px 55px #76544955;
+      outline: 3px solid #b9788e; outline-offset: 4px;
+    }
+    .photo-link img { display: block; width: 100%; height: auto; }
+    .heart {
+      position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+      border: 1px solid #fff; border-radius: 999px; padding: 11px 19px;
+      background: #fffaf0eF; color: #9b526b;
+      box-shadow: 0 5px 18px #4d2d2d35;
+      font: 600 15px Georgia, serif; white-space: nowrap;
+      animation: heartbeat 1.7s ease-in-out infinite;
+    }
+    .hint { color: #805d55; margin: 19px 0 0; font-size: .95rem; letter-spacing: .04em; }
+    @keyframes heartbeat { 0%,100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.06); } }
+    @media (prefers-reduced-motion: reduce) { .heart { animation: none; } .photo-link { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="intro">A little surprise, just for you… ♡</p>
+    <a class="photo-link" href="https://sithmiforyou.vercel.app/" aria-label="Open your surprise">
+      <img src="assets/Sithmi.webp" alt="A scrapbook collage of two cherished moments together">
+      <span class="heart">Tap here for your surprise ♥</span>
+    </a>
+    <p class="hint">Made with love, just for you ✨</p>
+  </main>
+</body>
+</html>
